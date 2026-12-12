@@ -58,7 +58,7 @@ class SearchOptions extends Equatable {
 
 /// Bitmask for requested search types.
 /// Only none, geo, biz are currently implements
-/// Other types are left for future compatability
+/// Other types are left for future compatibility
 enum SearchType {
   none,
   geo,
